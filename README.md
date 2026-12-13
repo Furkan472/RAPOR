@@ -102,5 +102,8 @@ Kamerayı serbest bırakır.
 cv2.destroyAllWindows()
 Tüm pencereleri kapatır.
 GitHub Repository
-Repository linki:
+Repository linki:https://github.com/Furkan472/RENK-ALGILAMA-#
+
+
+
 
